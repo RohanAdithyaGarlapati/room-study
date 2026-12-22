@@ -8,7 +8,9 @@ A bathroom planning campaign for Tampa Bay and Greater Orlando. Homeowners leave
 
 ## The decision
 
-Which channel earns the next dollar? In the six-week **simulated** dataset, a lead costs $38 on Meta and $101 on Google Search. Once you look at the calendar, Search costs $226 per booking and Meta costs $331. Before increasing spend, check qualification and attendance in each market. For the next social test, keep the photograph, offer, audience and follow-up fixed. Change just the headline.
+Which channel earns the next dollar? In the six-week **simulated** dataset, a lead costs $38 on Meta and $101 on Google Search. Once you look at the calendar, Search costs $226 per booking and Meta costs $331. Before increasing spend, check qualification and attendance in each market. The [budget comparison](https://rohanadithyagarlapati.github.io/room-study/campaign.html#budget) lets you shift up to $3,000 and model higher costs on the next dollar. Moving $1,000 from Meta to Search adds an estimated 1.4 bookings at average rates. At a 46% premium on the new Search bookings, that advantage all but disappears. These scenarios illustrate sensitivity and do not predict results.
+
+For the next social test, keep the photograph, offer, audience and follow-up fixed. Change just the headline.
 
 This is an independent portfolio project. The interiors are generated design visualizations. No media spend, appointments, client endorsements or business results are claimed.
 
@@ -48,5 +50,6 @@ Serve this directory over HTTP to enable image downloads. No build step, keys or
 python -m http.server 8000
 # Open http://localhost:8000/
 node report/report.test.cjs
+node tests/budget.test.cjs
 node tests/intent.test.cjs
 ```

@@ -23,3 +23,17 @@ figcaption{font-size:12px;color:var(--mut);margin-top:5px}
 output{overflow-wrap:anywhere;display:block;background:#f4f4ec;padding:18px;margin-top:22px;font-size:14px}
 #feedback{font-size:13px;margin-top:8px}.end h2{margin:18px 0}.end .lead{max-width:800px}
 @media(max-width:900px){.editorial,.pairing,.duoband{grid-template-columns:1fr;gap:30px}.editorial{padding-block:34px}.editorial img{height:42vh}.modes{margin:19px 0;gap:18px;flex-wrap:wrap}.modes button{font-size:14px;padding:6px 0}.stats{display:grid;gap:18px;padding-block:32px}.mat img,.stacked img{max-width:360px}.local-links a:not(.under){font-size:22px}.paper .pair{gap:10px}.paper select{font-size:13px}.duoband{padding-block:38px}}
+.allocation {border-bottom:1px solid var(--line)}
+.allocation h2 {margin-top:18px}
+.allocation p.muted {font-size:15px}
+.allocation label {display:block}
+.allocation label b {float:right}
+.allocation input[type=range] {accent-color:var(--fg);padding:0;margin:8px 0 16px;cursor:pointer;min-height:24px}
+.allocation select {margin-bottom:18px}
+.allocation table {width:100%;font-variant-numeric:tabular-nums;text-align:right;border-collapse:collapse;font-size:15px}
+.allocation caption {text-align:left;font-size:13px;color:var(--mut);padding-bottom:8px}
+.allocation th:first-child {text-align:left;font-weight:500}
+.allocation th,.allocation td {border-bottom:1px solid var(--line);padding:8px 0}
+#outlook {font-size:16px;margin-bottom:15px}
+@media(max-width:490px){.allocation table,.allocation label{font-size:14px}.allocation .paper{padding:18px}.allocation select{font-size:14px}.allocation>*{min-width:0}}
+

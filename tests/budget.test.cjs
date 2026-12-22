@@ -1,0 +1,17 @@
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const compare = require("../assets/budget.js");
+const sample = require("vm").runInNewContext(fs.readFileSync(require.resolve("../report/sample.js"),"utf8")+"\nsample");
+const res = compare(sample, true, 1000, 0);
+assert.equal(res.old.spend,30174);
+assert.equal(res.old.booked,104);
+assert.equal(res.old.attended,81);
+assert.equal(res.booked.toFixed(1),"105.4");
+assert.equal(Math.round(res.breakEven),46);
+assert.equal(compare(sample,true,0,50).attended,81);
+assert.equal(compare(sample,true,1000,res.breakEven).booked,104);
+assert.ok(compare(sample,true,1000,50).booked<104);
+assert.ok(compare(sample,false,1000,0).booked<104);
+assert.throws(()=>compare(sample,false,-1,0));
+assert.throws(()=>compare(sample,true,90000,0));
+console.log("Budget scenarios passed.");

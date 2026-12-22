@@ -6,13 +6,15 @@
 <title>Room Study | Bathroom campaign and media plan</title>
 <meta name="description" content="An independent home remodeling campaign with paid search, social ads, neighborhood mail, a planning tool and weekly cost per booked consultation.">
 <meta name="robots" content="noindex"><link rel="stylesheet" href="assets/campaign.css">
-<script src="assets/campaign.js" defer></script></head>
+<script src="assets/campaign.js" defer></script>
+<script src="report/sample.js" defer></script>
+<script src="assets/budget.js" defer></script></head>
 <body><header><div class="wrap bar"><a class="brand" href="index.html"><svg viewBox="-2 -2 48 54" width="32" height="36" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M0 50V22a22 22 0 0 1 44 0v28 M7 50V22a15 15 0 0 1 30 0v28 M14 50V22a8 8 0 0 1 16 0v28"/></svg>Room Study</a><nav aria-label="Main"><a href="index.html">Planning guide</a><a href="#channels">Channels</a><a aria-current="page" href="campaign.html">Campaign</a><a href="report/index.html">Reports</a></nav><a href="index.html#planner" class="btn small">Try the planner <span>↗</span></a></div></header>
 <main><section class="wrap editorial"><div>
 <div class="kicker"><i></i> Independent campaign &nbsp; / &nbsp; Florida</div>
 <h1>From a crowded counter to a <em>design visit.</em></h1>
 <p class="lead">A homeowner might know what’s wrong long before they know what to ask a designer. Give them a personal bathroom plan, then measure which channels lead to a booked visit.</p>
-<div class="actions"><a class="btn" href="#channels">Explore the campaign <span>↓</span></a><a href="report/index.html" class="under">Review results ↗</a></div></div>
+<div class="actions"><a class="btn" href="#channels">Explore the campaign <span>↓</span></a><a href="#budget" class="under">Compare budgets ↓</a></div></div>
 <figure><img src="assets/jade.jpg" alt="Green tiles, brass fixtures and an uncluttered walnut vanity" width="1536" height="1024"><figcaption>01 &nbsp; / &nbsp; Jade &amp; Brass &nbsp; · &nbsp; Concept visualization</figcaption></figure></section>
 <section class="ink"><div class="wrap stats"><div><small>Objective</small><h3>Booked consultations</h3></div><div><small>Audience</small><h3>Homeowners planning a remodel</h3></div><div><small>Markets</small><h3>Tampa Bay &amp; Greater Orlando</h3></div></div></section>
 <section class="wrap section" id="channels"><div class="kicker"><i></i> Acquisition plan</div><h2>One offer. <em>Five ways in.</em></h2>
@@ -51,5 +53,24 @@
 </section>
 <section class="ink"><div class="wrap duoband"><div><div class="kicker">Campaign links</div><h2>Keep the source <em>with the visit.</em></h2><p>Choose a market and placement to generate a tagged link. Test the visit, then inspect the local event log in the planner.</p></div><div class="paper"><div class="pair"><div><label for="area">Market</label><select id="area"><option value="tampa">Tampa Bay</option><option value="orlando">Greater Orlando</option></select></div><div><label for="channel">Placement</label><select id="channel"><option value="a">Facebook A</option><option value="b">Facebook B</option><option value="story">Instagram Story</option><option value="search">Google Search</option><option value="mail">Postcard</option><option value="gbp">Business Profile</option><option value="email">Email</option></select></div></div>
 <output id="tag"></output><div class="actions"><button class="btn small" id="copy">Copy link</button><a id="try" class="under" href="index.html" target="_blank" rel="noopener">Test the visit ↗</a></div><div id="feedback" role="status"></div></div></div></section>
+<section class="wrap duoband allocation" id="budget">
+<div><div class="kicker"><i></i> Budget scenario &nbsp; / &nbsp; Sample data</div>
+<h2>Where would you put the <em>next $1,000?</em></h2>
+<p>Try moving part of the same six-week budget between Meta and Google Search. A cheaper lead only helps if enough homeowners go on to book.</p>
+<p class="muted">This scenario uses the sample booking and attendance rates from both markets. The cost adjustment only affects new spend. Demand, sales capacity and lead quality can change as spend rises.</p>
+<a class="under" href="report/index.html">Check the underlying figures ↗</a></div>
+<div class="paper">
+<label for="toward">Move budget</label>
+<select id="toward"><option value="search">From Meta to Google Search</option><option value="meta">From Google Search to Meta</option></select>
+<label for="shift">Amount to move <b id="dollars"></b></label>
+<input id="shift" type="range" min="0" max="3000" step="100" value="1000">
+<label for="pressure">Higher cost per new booking <b id="premium"></b></label>
+<input id="pressure" type="range" min="0" max="100" step="5" value="0">
+<table><caption>Six weeks across five channels</caption><thead><tr><th scope="col">Measure</th><th scope="col">Sample</th><th scope="col">Scenario</th></tr></thead>
+<tbody><tr><th scope="row">Spend</th><td id="current"></td><td id="projected"></td></tr>
+<tr><th scope="row">Booked</th><td id="was"></td><td id="now"></td></tr>
+<tr><th scope="row">Attended</th><td id="seen"></td><td id="expected"></td></tr></tbody></table>
+<p id="outlook" aria-live="polite"></p><button class="under" type="button" id="restore">Reset scenario ↺</button>
+</div></section>
 <section class="wrap section end"><small>Weekly review &nbsp; · &nbsp; Example data</small><h2>Follow the appointment.</h2><p class="lead">In the six-week sample, Meta brought in cheaper leads. Google Search cost $226 per booked appointment, compared with $331 for Meta. Compare your own channels by importing a spend file and a lead export.</p><div class="actions"><a href="report/index.html" class="btn">Open the report <span>↗</span></a><a href="resources/measurement.md" download class="under">Tracking plan ↓</a></div></section>
 </main><footer><div class="wrap row"><span>Room Study &nbsp; / &nbsp; Independent design concept &nbsp; · &nbsp; Interior visualizations</span><div class="links"><a href="index.html">Planning guide</a><a href="campaign.html">Campaign</a><a href="report/index.html">Reports</a></div></div></footer></body></html>
