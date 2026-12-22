@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Consultation report | Room Study</title>
+  <link rel="stylesheet" href="report.css">
+  <script defer src="sample.js"></script>
+  <script defer src="data.js"></script>
+  <script defer src="report.js"></script>
+</head>
+<body>
+  <header>
+    <a class="logo" href="../index.html">Room Study</a>
+    <nav aria-label="Explore">
+      <a href="../index.html">Planning guide</a><a href="../campaign.html">Campaign</a><a href="./index.html" aria-current="page">Reports</a>
+    </nav>
+  </header>
+  <main>
+    <div class="line title">
+      <div><div class="eyebrow">Bathroom remodeling &nbsp; / &nbsp; Weekly review <span id="printMode"></span></div>
+      <h1>Consultation report</h1></div>
+      <div class="actions"><button id="imports">Load data</button><button class="solid" id="print">Print report ↗</button></div>
+    </div>
+    <section class="filters">
+      <label>Market<select id="market"></select></label>
+      <label>Channel<select id="channel"></select></label>
+      <label>Period<select id="period"></select></label>
+      <button id="reset">Reset</button>
+      <span id="mode"></span>
+    </section>
+    <div class="line subline"><p id="scope"></p><span id="status"></span></div>
+    <section id="cards" aria-label="Scorecard"></section>
+    <section class="pair">
+      <article class="brief"><div class="eyebrow">Decision for this review</div>
+        <h2 id="headline"></h2><p id="why"></p><p id="next"></p>
+      </article>
+      <article class="chart">
+        <div class="line">
+          <h2 id="chartTitle">Booked visits</h2>
+          <div id="switch"><button id="volume" aria-pressed="true">Visits</button><button id="cost" aria-pressed="false">Cost</button></div>
+        </div>
+        <div id="plot"></div><p id="legend"></p>
+      </article>
+    </section>
+    <section class="panel">
+      <div class="line"><h2 id="tableTitle">Channel performance</h2><button id="download">Export summary ↓</button></div>
+      <div class="scroll"><table>
+        <thead><tr><th scope="col">Channel</th><th>Spend</th><th>Leads</th><th>Cost / lead</th><th>Qualified</th><th>Fit rate</th><th>Booked</th><th>Cost / booking</th><th>Attended</th></tr></thead>
+        <tbody id="body"></tbody><tfoot id="foot"></tfoot>
+      </table></div>
+      <p id="mail"></p>
+    </section>
+    <section class="panel">
+      <div class="line"><h2>Weekly briefing</h2><button id="memo">Save brief ↓</button></div>
+      <div id="review"></div>
+    </section>
+    <details>
+      <summary>Counting rules &amp; limits</summary>
+      <p>Group by the Monday of the first tracked inquiry or mail drop. Keep all later stages on that original row. Each ID represents one inquiry. Repeated copies count once. A lead is qualified when a homeowner in the service area wants a full remodel. Each booked consultation counts once, including attended appointments.</p>
+      <p>Fit rate divides qualified leads by all leads. Attendance divides completed visits by bookings. Cost per lead and cost per booking divide total channel spend by the corresponding count. A dash indicates a missing denominator. Mail response is unique inquiries per piece mailed. Weeks without spend rows are excluded.</p>
+      <p>Compare cohorts only after the same follow-up window. This example assumes 28 days of observation after acquisition. Completed visits do not establish sales, revenue or incremental lift. Small counts are directional. The example is fictional.</p>
+    </details>
+    <footer>Room Study &nbsp; / &nbsp; Independent campaign portfolio</footer>
+  </main>
+  <dialog id="loader" aria-labelledby="modalTitle">
+    <div class="line"><h2 id="modalTitle">Update the report</h2><button id="close" aria-label="Close">×</button></div>
+    <p>Bring two UTF-8 CSVs with the same columns as the examples. Use anonymous IDs only. Files stay in this tab and disappear on refresh.</p>
+    <div class="actions"><button id="sampleSpend">Spend CSV ↓</button><button id="sampleCrm">CRM CSV ↓</button></div>
+    <form id="upload">
+      <label>1 &nbsp; Spend by week, market and channel<input id="spendFile" required type="file" accept=".csv,text/csv"></label>
+      <label>2 &nbsp; Latest stage for each lead<input id="crmFile" required type="file" accept=".csv,text/csv"></label>
+      <details><summary>Format guide</summary>
+        <p>Use Mondays as YYYY-MM-DD. Use the exact market and channel names in the examples. Enter dollars with up to two decimals. Use zero pieces for digital channels. Keep one spend row per week, market and channel.</p>
+        <p>Lead IDs begin with L- and 4–8 digits. Choose the final stage from lead, qualified, booked or attended. Use plain comma-separated values without currency symbols, thousands separators or embedded commas. Limit each file to 5 MB.</p>
+      </details>
+      <p role="alert" id="error"></p>
+      <div class="actions"><button class="solid" type="submit">Load both files</button><button type="button" id="restore">Restore sample</button></div>
+    </form>
+  </dialog>
+</body>
+</html>

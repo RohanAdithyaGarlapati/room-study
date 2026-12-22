@@ -1,0 +1,25 @@
+market,ad_group,term,match_type,purpose
+Tampa Bay,Remodel planning,bathroom remodeling Tampa,exact,Review booking quality and search terms weekly
+Tampa Bay,Remodel planning,South Tampa bathroom design,phrase,Review booking quality and search terms weekly
+Tampa Bay,Remodel planning,primary bath renovation Tampa,phrase,Review booking quality and search terms weekly
+Tampa Bay,Remodel planning,bathroom designer near me,phrase,Review booking quality and search terms weekly
+Tampa Bay,Vanity storage,bathroom vanity design Tampa,phrase,Review booking quality and search terms weekly
+Tampa Bay,Vanity storage,custom bath storage Tampa,phrase,Review booking quality and search terms weekly
+Tampa Bay,Vanity storage,bathroom layout designer Tampa,phrase,Review booking quality and search terms weekly
+Tampa Bay,All groups,jobs,negative phrase,Exclude after confirming irrelevant demand
+Tampa Bay,All groups,careers,negative phrase,Exclude after confirming irrelevant demand
+Tampa Bay,All groups,apprenticeship,negative phrase,Exclude after confirming irrelevant demand
+Tampa Bay,All groups,leaking faucet repair,negative phrase,Exclude after confirming irrelevant demand
+Tampa Bay,All groups,free plumbing training,negative phrase,Exclude after confirming irrelevant demand
+Greater Orlando,Remodel planning,bathroom remodeling Orlando,exact,Review booking quality and search terms weekly
+Greater Orlando,Remodel planning,Winter Park bathroom design,phrase,Review booking quality and search terms weekly
+Greater Orlando,Remodel planning,primary bath renovation Orlando,phrase,Review booking quality and search terms weekly
+Greater Orlando,Remodel planning,bathroom designer near me,phrase,Review booking quality and search terms weekly
+Greater Orlando,Vanity storage,bathroom vanity design Orlando,phrase,Review booking quality and search terms weekly
+Greater Orlando,Vanity storage,custom bath storage Orlando,phrase,Review booking quality and search terms weekly
+Greater Orlando,Vanity storage,bathroom layout designer Orlando,phrase,Review booking quality and search terms weekly
+Greater Orlando,All groups,jobs,negative phrase,Exclude after confirming irrelevant demand
+Greater Orlando,All groups,careers,negative phrase,Exclude after confirming irrelevant demand
+Greater Orlando,All groups,apprenticeship,negative phrase,Exclude after confirming irrelevant demand
+Greater Orlando,All groups,leaking faucet repair,negative phrase,Exclude after confirming irrelevant demand
+Greater Orlando,All groups,free plumbing training,negative phrase,Exclude after confirming irrelevant demand
